@@ -1,308 +1,200 @@
-<!DOCTYPE html>
-<html lang="hi">
+<!DOCTYPE html><html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Personal Portfolio</title>
-
-<style>
+<title>Kuldeep Rajput | Name Style Generator</title><style>
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #0f172a;
-    color: white;
-    line-height: 1.6;
+  font-family: Arial, sans-serif;
+  background: #10101c;
+  color: white;
+  min-height: 100vh;
 }
 
-header {
-    background: #111827;
-    padding: 18px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    position: sticky;
-    top: 0;
-    z-index: 100;
+#welcome {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(135deg, #10101c, #34205e);
+  padding: 20px;
 }
 
-.logo {
-    color: #38bdf8;
-    font-size: 24px;
-    font-weight: bold;
+#welcome h1 {
+  font-size: 38px;
+  letter-spacing: 3px;
+  margin-bottom: 30px;
 }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 20px;
-    font-size: 15px;
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 22px;
+  font-size: 16px;
+  font-weight: bold;
 }
 
-nav a:hover {
-    color: #38bdf8;
+.enter {
+  background: #a855f7;
+  color: white;
 }
 
-.hero {
-    min-height: 90vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 50px;
-    padding: 50px 8%;
-    flex-wrap: wrap;
+#generator {
+  display: none;
+  padding: 25px 15px;
+  max-width: 750px;
+  margin: auto;
 }
 
-.hero img {
-    width: 280px;
-    height: 350px;
-    object-fit: cover;
-    border-radius: 20px;
-    border: 3px solid #38bdf8;
-    box-shadow: 0 0 30px #0284c7;
+h2 {
+  text-align: center;
+  margin: 15px 0 10px;
+  color: #c084fc;
 }
 
-.hero-text {
-    max-width: 550px;
+.subtitle {
+  text-align: center;
+  color: #bbb;
+  margin-bottom: 25px;
 }
 
-.hero-text h1 {
-    font-size: 42px;
-    margin-bottom: 15px;
+.search-box {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 25px;
 }
 
-.hero-text h1 span {
-    color: #38bdf8;
+input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #777;
+  font-size: 17px;
+  outline: none;
 }
 
-.hero-text p {
-    color: #cbd5e1;
-    font-size: 18px;
+.search-btn {
+  background: #9333ea;
+  color: white;
 }
 
-.btn {
-    display: inline-block;
-    margin-top: 25px;
-    padding: 12px 25px;
-    background: #0284c7;
-    color: white;
-    text-decoration: none;
-    border-radius: 8px;
-    transition: 0.3s;
+.card {
+  background: #202033;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #38384e;
 }
 
-.btn:hover {
-    background: #38bdf8;
-    transform: scale(1.05);
+.style-name {
+  font-size: 19px;
+  overflow-wrap: anywhere;
 }
 
-section {
-    padding: 70px 8%;
-}
-
-.title {
-    text-align: center;
-    font-size: 32px;
-    color: #38bdf8;
-    margin-bottom: 35px;
-}
-
-.about-box {
-    background: #1e293b;
-    padding: 30px;
-    border-radius: 15px;
-    max-width: 850px;
-    margin: auto;
-    text-align: center;
-}
-
-.about-box p {
-    color: #cbd5e1;
-    font-size: 17px;
-}
-
-.skills {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-.skill {
-    background: #1e293b;
-    padding: 25px;
-    width: 220px;
-    text-align: center;
-    border-radius: 12px;
-    border-bottom: 3px solid #38bdf8;
-}
-
-.skill h3 {
-    color: #38bdf8;
-    margin-bottom: 10px;
-}
-
-.goal {
-    background: #1e293b;
-    max-width: 850px;
-    margin: auto;
-    padding: 30px;
-    border-radius: 15px;
-    text-align: center;
-}
-
-.goal p {
-    color: #cbd5e1;
+.copy {
+  background: #9333ea;
+  color: white;
+  padding: 9px 13px;
+  font-size: 13px;
+  flex-shrink: 0;
 }
 
 footer {
-    background: #111827;
-    text-align: center;
-    padding: 25px;
-    color: #94a3b8;
+  text-align: center;
+  color: #888;
+  padding: 25px 10px;
+}
+</style></head><body><div id="welcome">
+  <h1>KULDEEP RAJPUT</h1>
+  <button class="enter" onclick="openGenerator()">ENTER</button>
+</div><div id="generator">  <h2>NAME STYLE GENERATOR</h2>
+  <p class="subtitle">Enter any name and create stylish names</p>  <div class="search-box">
+    <input id="nameInput" type="text"
+      placeholder="Enter your name...">
+    <button class="search-btn" onclick="generate()">Go</button>
+  </div>  <div id="results"></div>  <footer>Created by KULDEEP RAJPUT</footer></div><script>
+function openGenerator() {
+  document.getElementById("welcome").style.display = "none";
+  document.getElementById("generator").style.display = "block";
 }
 
-@media(max-width: 700px) {
-    header {
-        flex-direction: column;
-        gap: 12px;
-    }
+function generate() {
+  const name = document.getElementById("nameInput").value.trim();
 
-    nav a {
-        margin: 0 7px;
-        font-size: 13px;
-    }
+  if (!name) {
+    alert("Please enter a name!");
+    return;
+  }
 
-    .hero {
-        text-align: center;
-    }
+  const styles = [
+    name.toUpperCase(),
+    name.toLowerCase(),
+    "꧁༺ " + name + " ༻꧂",
+    "『 " + name + " 』",
+    "★彡 " + name + " 彡★",
+    "♛ " + name + " ♛",
+    "亗 " + name + " 亗",
+    "꧁ঔৣ☬ " + name + " ☬ঔৣ꧂",
+    "『★』" + name + "『★』",
+    "ツ " + name + " ツ",
+    "♡ " + name + " ♡",
+    "༄ᶦᶰᵈ᭄ " + name,
+    "◥꧁ད " + name + " ཌ꧂◤",
+    "✿ " + name + " ✿",
+    "⚡ " + name + " ⚡"
+  ];
 
-    .hero-text h1 {
-        font-size: 32px;
-    }
+  const result = document.getElementById("results");
+  result.innerHTML = "";
 
-    .hero img {
-        width: 230px;
-        height: 290px;
-    }
+  styles.forEach(style => {
+    const card = document.createElement("div");
+    card.className = "card";
+
+    const text = document.createElement("span");
+    text.className = "style-name";
+    text.textContent = style;
+
+    const copyBtn = document.createElement("button");
+    copyBtn.className = "copy";
+    copyBtn.textContent = "COPY";
+
+    copyBtn.onclick = async function() {
+      try {
+        await navigator.clipboard.writeText(style);
+      } catch (e) {
+        const temp = document.createElement("textarea");
+        temp.value = style;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand("copy");
+        temp.remove();
+      }
+
+      copyBtn.textContent = "COPIED!";
+      setTimeout(() => copyBtn.textContent = "COPY", 1200);
+    };
+
+    card.appendChild(text);
+    card.appendChild(copyBtn);
+    result.appendChild(card);
+  });
 }
-</style>
-</head>
 
-<body>
-
-<header>
-    <div class="logo">My Portfolio</div>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#goals">Goals</a>
-    </nav>
-</header>
-
-<!-- HOME SECTION -->
-<div class="hero" id="home">
-
-    <img src="61153.png" alt="My Profile Photo">
-
-    <div class="hero-text">
-        <h1>Hello, I'm <span>A Web Developer</span></h1>
-
-        <p>
-            Welcome to my personal website.
-            Main abhi website development seekh raha hoon
-            aur naye-naye projects banakar apni skills
-            improve karna chahta hoon.
-        </p>
-
-        <a href="#about" class="btn">Know More</a>
-    </div>
-
-</div>
-
-<!-- ABOUT SECTION -->
-<section id="about">
-
-    <h2 class="title">About Me</h2>
-
-    <div class="about-box">
-
-        <p>
-            Main ek student hoon aur mujhe technology
-            aur website development mein interest hai.
-            Main HTML, CSS aur JavaScript seekh raha hoon.
-
-            Mera aim hai ki main khud se achhi websites
-            design aur develop kar sakun.
-
-            Main naye concepts seekhne, practice karne
-            aur apne projects ko behtar banane par
-            focus karta hoon.
-        </p>
-
-    </div>
-
-</section>
-
-<!-- SKILLS SECTION -->
-<section id="skills">
-
-    <h2 class="title">My Learning Skills</h2>
-
-    <div class="skills">
-
-        <div class="skill">
-            <h3>HTML</h3>
-            <p>Website ka structure banana seekh raha hoon.</p>
-        </div>
-
-        <div class="skill">
-            <h3>CSS</h3>
-            <p>Website ko design aur attractive banana seekh raha hoon.</p>
-        </div>
-
-        <div class="skill">
-            <h3>JavaScript</h3>
-            <p>Website mein interactive features banana seekh raha hoon.</p>
-        </div>
-
-    </div>
-
-</section>
-
-<!-- GOALS SECTION -->
-<section id="goals">
-
-    <h2 class="title">My Goals</h2>
-
-    <div class="goal">
-
-        <p>
-            1. Apni padhai mein achha performance karna.<br><br>
-
-            2. Website development mein strong skills banana.<br><br>
-
-            3. Khud ki professional websites develop karna.<br><br>
-
-            4. Nayi technologies seekhte rehna.<br><br>
-
-            5. Apne knowledge aur skills ko improve karna.
-        </p>
-
-    </div>
-
-</section>
-
-<footer>
-    <p>© 2026 My Personal Portfolio | Made with HTML & CSS</p>
-</footer>
-
-</body>
-</html>
+document.getElementById("nameInput").addEventListener("keypress", function(e) {
+  if (e.key === "Enter") generate();
+});
+</script></body>
+</html><!DOCTYPE html>
